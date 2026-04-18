@@ -21,4 +21,4 @@ dev = [
 onion = { git = "https://github.com/NathanDraco22/onion-cli.git" }
 
 [tool.ty.environment]
-extra-paths = ["./app"]
+extra-paths = ["./app", ".venv/Lib/site-packages"]
